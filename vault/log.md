@@ -9052,3 +9052,45 @@
 - Replaced the generated placeholder summary records with real content notes. Cross-referenced Impeccable sources [src-2026-06-27-001] [src-2026-08-09-002], the Jobberman and SHL assessment records [src-2026-09-29-006] [src-2026-09-29-007], and the verified Aakash Gupta app-liability source [src-2026-11-04-001] for the legal-risk checklist.
 - Kept the LazyJSON perf figures and both package benchmarks as project-published claims. The t.co wQFWG9HC72 record stays explicitly unresolved.
 - Vault totals: 1,044 source records, 1,038 raw files, 0 pending inbox items. Lint still reports only the standing orphan-page warning.
+
+## [2026-11-06 20:30] research | GPUI examples and testing docs
+- Captured the user's gpui.rs/examples/#accessibility-and-testing link as src-2026-11-06-020. The vault had earlier GPUI-side coverage (react-native-gpui, GPUix, gpui-component) but nothing from the official gpui.rs domain.
+- Recorded the framework description, the AccessKit accessibility note, and the testing.rs patterns from the linked Zed repository example.
+- Flagged a nav defect: four advertised anchors, including the user's #accessibility-and-testing, have no matching element in the rendered page; only #layout-and-styling resolves. The testing content rides under the counter-and-testing example link in "Views and state".
+- Cross-referenced the vault's react-native-gpui and GPUix sources. No GPUI install, build, or run.
+
+## [2026-11-06 20:40] research | Promptfoo intro and acquisition
+- Captured the user's promptfoo.dev/docs/intro/ link as src-2026-11-06-021, with the repository README, npm registry metadata, and the company's OpenAI acquisition post.
+- Recorded MIT licensing, npm latest 0.125.1 on Node >= 22.22.0, and repository stats (26,908 stars, 2,668 forks, 921 open issues at capture).
+- Flagged the acquisition as company-reported with closing conditions pending, plus the founding-date mismatch (post says 2024; npm and GitHub artifacts date to April and May 2023).
+- Kept the project's local-privacy and battle-tested positioning as vendor claims. No install, run, or commit.
+
+## [2026-11-06 20:48] research | QuiverAI
+- Captured the user's quiver.ai link as src-2026-11-06-022, with the Arrow 2 / Arrow 2 Telos update post, developer docs surface, and npm CLI registry facts.
+- Recorded the hosted-model positioning (SVG generation, vectorization, and SVG animation), sandbox key behavior, agent-side integration (MCP plus Cursor and Codex plugins), and the @quiverai/sdk / Vercel AI SDK route.
+- The CLI quiverai package is "UNLICENSED" in npm and its monorepo URL 404s via the GitHub API at capture, so keep neutral next steps pending terms.
+- All output-quality and speed claims stay vendor-reported. No account creation, API call, or generation.
+
+## [2026-11-06 21:02] research | Pixel Point compress-video skill
+- Captured the user pasted promo post and the SKILL.md content plus compression, scan-and-optimize reference files as src-2026-11-06-023.
+- Recorded what the skill actually does: mandated VP9/H.265 dual outputs with specific CRF defaults, auto audio removal, and an HTML <video> snippet with a built AV1 codec string.
+- Kept the 80-90% reduction and any-not-Mobile claims as unverified vendor claims from the social post. Flagged that unattended scan-and-optimize would rewrite a project; no install into this vault.
+- Cross-referenced the existing Aval interactive video format from the same maker, src-2026-07-16-002. Nothing was installed or executed.
+
+## [2026-11-06 21:10] research | AttentionHQ Claude video commands guide
+- Captured the user's t.co/8DdloRF3Z7 shortlink as src-2026-11-06-024, resolving to app.attentionfactory.io/guides/40-claude-commands-to-edit-better-videos (Nov 5, 2026, 6 min read, free sign-in required).
+- Recorded the visible teaser text, meta description, and the Claude Code + "video-effects skill" method; the skill's source repo is not linked in the accessible HTML.
+- The paywall gates the 40 commands and sample prompts; no account was created and the full guide was not read. Contextually related to src-2026-11-06-023 (Pixel Point compress-video skill), but different in purpose.
+
+## [2026-11-06 21:16] research | Underdog Woof TTS
+- Captured the user's underdog.ai/woof link as src-2026-11-06-025, plus the two-voice model card on Hugging Face.
+- Recorded 31.7 MB one-voice in-browser and 40.6 MB two-voice (Juno, Mira) artifacts, WERs self-measured on the Gradium TTS Hard Cases set, and CPU speed and memory profiles.
+- Marked every accuracy and comparison number on the card's table as Underdog's own runs, not the other makers' published results.
+- License dominates: Underdog Non-Commercial License 1.0 (CC BY-NC 4.0), no commercial use without a license. Noted the Kokoro-vs-Woof tradeoff for the Elias voice pipeline decision; no install, download, or generation here.
+
+## [2026-11-06 21:26] research | Phonon 31m-en as a commercial-safe Woof alternative
+- Captured Gradium's Phonon 31m-en model card and both Gradium blog posts as src-2026-11-06-026, plus cross-references to the Underdog Woof vendor comparison [src-2026-11-06-025], the earlier Pocket TTS record [src-2026-11-06-002], and the separate Infatoshi Phonon app [src-2026-11-06-026].
+- Recorded the Apache-2.0 model licensing, 64.5 MB q8 weights, 31M parameter streaming architecture across browser, iPhone (Core ML), Android (TalkBack engine), Rust, C, and OpenAI-server runtimes.
+- Kept Gradium's own Elo and WER figures as self-published runs and placed them next to Underdog's independent 2.16% check on the neighboring artifact, giving Elias a concrete Apache-2.0 peer against Woof's non-commercial 1.42%.
+- Nothing was installed, downloaded, or generated.
+- Follow-up: appended the voice-customization volume to src-2026-11-06-026 from the runtime README and Gradium pricing pages. Recorded catalog on-demand voices, three custom-voice paths (design, instant clone, pro clone), the local .safetensors workflow, and the free-tier non-commercial restriction on cloud voice creation.
