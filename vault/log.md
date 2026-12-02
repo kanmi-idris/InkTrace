@@ -9094,3 +9094,74 @@
 - Kept Gradium's own Elo and WER figures as self-published runs and placed them next to Underdog's independent 2.16% check on the neighboring artifact, giving Elias a concrete Apache-2.0 peer against Woof's non-commercial 1.42%.
 - Nothing was installed, downloaded, or generated.
 - Follow-up: appended the voice-customization volume to src-2026-11-06-026 from the runtime README and Gradium pricing pages. Recorded catalog on-demand voices, three custom-voice paths (design, instant clone, pro clone), the local .safetensors workflow, and the free-tier non-commercial restriction on cloud voice creation.
+
+## [2026-11-07 00:00] research | TokenEconomizer capture
+- Captured Microsoft Research's TokenEconomizer (arXiv:2610.22732, repo microsoft/TokenEconomizer, Apache-2.0) as src-2026-11-07-001 from the HF paper page, arXiv abstract, GitHub README, and project page.
+- Resolved the user-shared truncated GitHub link `/microsoft/TokenEco` (404) to `/microsoft/TokenEconomizer`.
+- Recorded the three black-box mechanisms (micro-skills, tool pruning, failure-loop intervention), host support, local `~/.tokeneconomizer` state, and author-reported savings: 18.4-30.9% on SWE-Bench across five agent-model combinations, 16-21% Web-Bench, 6-20% security-auditing.
+- Kept all benchmark and Pass@1 claims as author-reported; nothing was installed, run, or reproduced.
+
+## [2026-11-07 00:05] research | Whisker capture
+- Captured whiskerrs/whisker as src-2026-11-07-002 from the GitHub README and repo metadata.
+- Recorded the project's pre-alpha Rust cross-platform UI pitch: fine-grained reactivity, Taffy layout, native Host renderers, typed styling, modules/routing, and hot reload for iOS/Android/desktop/web; MIT OR Apache-2.0 license.
+- Kept all capability and performance claims as project-stated; nothing was installed, built, or run.
+
+## [2026-11-07 00:12] research | Figma Community AI skills capture
+- Captured the Figma Community AI skills library page as src-2026-11-07-003 via a browser text extract (https://www.figma.com/community/ai-skills?resource_type=skills).
+- Recorded the page's framing of skills as reusable, community-published instructions for design agents, visible categories, and a sample of Popular-view skill names/authors as observed.
+- Noted the capture is dynamic and point-in-time; no individual skills were opened, applied, or tested.
+
+## [2026-11-07 00:24] research | AppDrop capture
+- Captured AppDrop (appdrop.app, docs.appdrop.app) as src-2026-11-07-004 via browser snapshot and docs text extract.
+- Recorded the project's app-sharing/signing model: CLI/web upload of iOS/Android/Mac/Vision Pro builds, per-user iOS re-signing with Apple ID, share/update links, CI/script usage, and documented expiry/capability caveats (suffixed bundle ID breaks push/Sign in with Apple/universal links/iCloud-App Groups/IAP; extensions removed without paid account).
+- Kept all claims as project-documented; nothing was installed, uploaded, or run.
+
+## [2026-11-07 00:34] research | Expo Explore capture
+- Captured expo/explore as src-2026-11-07-005 from the GitHub README (MIT) plus user-shared post context.
+- Recorded its purpose as app-state/screen mapping and PR visual review: screenshot graphs of screens/taps, before/after changed-screen comparisons, deterministic/agent/replay capture modes, local and Expo Simulators paths, and CI/report hosting workflows.
+- Included user-shared attribution context (collaboration with @DaehyeonMun; inspiration credit to @aleqsio for screenmap and revyl atlas) as reported, not independently verified.
+- Kept all capability, requirement, and cost/safety claims as project-documented; nothing was installed, run, or verified.
+
+## [2026-11-07 00:46] research | ADEMark v1 capture
+- Captured ADEMark v1 (ademark.dev, repo zqkra/ademark) as src-2026-11-07-006 from the site report/table/method/fairness sections and user-shared context.
+- Recorded the benchmark framing: ADEs measured "as shipped" against a Bare CLI (Claude Code in Ghostty) on one Mac mini M4 (16 GB, macOS 27) with Claude Opus 5.5 effort high; last complete run ended 12 Nov 2026.
+- Noted reported highlights relevant to the shared note (several apps below Bare CLI on Hello/Real prompt tokens in that pass; Traycer 15.8% idle CPU) and preserved site caveats (single-machine, version/gap/method limits, DNF vs not measured, harness issues).
+- Kept all benchmark numbers and interpretations as author-reported; nothing was run, reproduced, or audited.
+
+## [2026-11-07 00:56] research | AnimateReactNative.com refresh capture
+- Captured AnimateReactNative.com (Catalin Miron) refresh as src-2026-11-07-007 from the site and user-shared post context.
+- Recorded the announced/visible agent-facing features: MCP server (search/get/list/motion-guide tools), free Reanimated motion skill, CLI add/sync workflow, and per-animation prompts, alongside the existing animation library/source model.
+- Noted site-stated counts/compatibility/pricing (153 animations, Expo SDK 54+/RN 0.81+/Reanimated 3-4, Pro one-time license) as claims.
+- Kept all claims unverified; nothing was purchased, installed, connected, or run.
+
+## [2026-11-23 20:59] research | mobile-agent-testers capture
+- Captured pierridotite/mobile-agent-testers as src-2026-11-23-001 after checking vault/index.md and searching existing source/wiki/raw records; no prior capture was found.
+- Read README, privacy, agent brief, compare, cheaper-model guide, applied examples, LocalSend run, personas, setup script, collect script, and the GitHub Actions workflow.
+- Recorded the persona-driven exploratory QA workflow, supported app frameworks/modes, 20-device matrix, author-reported examples/costs, concurrency caps, report encryption/data flow, and constraints around public Actions logs, model screenshot submission, test accounts, and secret inputs.
+- Kept capabilities and result figures as project claims. Did not install, fork, configure, build, or run the project; encryption/security not audited.
+
+## [2026-11-28 07:45] research | Unkernel capture
+- Captured Unkernel as `src-2026-11-28-001` using the latest published release at capture, `v0.2.0-261127-3b71fa5`, plus its README, guest-image docs, status file, open GitHub issues, an independent Node timing test, the trynix author’s nested-Firefox demo, and community discussion.
+- Recorded the architecture distinction: Linux kernel compiled to WebAssembly; ARM64 user programs run through `kwemu`. Kept project benchmarks and third-party comparisons as reported.
+- Noted that the live demo reached its Debian desktop. No guest commands, apps, agent CLIs, or benchmarks were run. The Wisp-hosting disclosure, uppercase-command hang, and WebKit memory-growth reports remain open or unreproduced.
+- Added a cautious assessment. No wiki page was added, so `vault/index.md` was not changed. No install, commit, or push.
+
+## [2026-11-28 08:04] research | Fable motion-design post and 12-rule article
+- Captured elucho's X post as `src-2026-11-28-002` and the linked wluha article as `src-2026-11-28-003`.
+- Resolved all 15 repository links. Preserved the post descriptions as author claims, not verified tool results.
+- Saved the article's 12-rule table, example prompts, and core workflow: format selection, a timed motion brief, a short test render, and frame-by-frame review for weight, overlap, and staging.
+- No repository was audited or run. No software was installed. No animation was generated. No wiki page was added, so `vault/index.md` was not changed.
+
+## [2026-12-02 16:11] research | Margelo NitroUI repository capture
+- Checked the vault first. No prior NitroUI repository capture existed; related captures cover `react-native-tgfx` and `react-native-nitro-rolling-number` as separate projects.
+- Captured the repository and live installation requirements as `src-2026-12-02-001`. Treated architecture, APIs, and platform support as project-documented behavior.
+- Reviewed two current GitHub issue reports separately: Android text clipping (#972, `src-2026-12-02-002`) and iOS Dynamic Type plus Android wrapped-text clipping (#945, `src-2026-12-02-003`). Their findings are reporter claims and were not reproduced. The #945 page listed open proposed fixes #967 and #968; merge/release status was not verified.
+- Read npm registry metadata as `src-2026-12-02-004`: `create-nitro-ui` and `nitro-ui-renderer` both list 0.3.0 as latest. This distinguishes npm publication from the GitHub Packages page, which says no GitHub Packages are published.
+- No packages were downloaded or installed. No build or test was run. No commit or push was made. No wiki page was added, so `vault/index.md` was not changed.
+
+## [2026-12-02 16:19] research | Silent Dictation repository capture
+- Checked the vault first. No prior capture existed for `oliverbhull/silent-dictation`; the related Hex capture is a separate spoken-voice transcription tool.
+- Captured the repository and a static review of its README, Swift package, build script, motion and classifier code, dataset storage, and Cactus Whistle adapter as `src-2026-12-02-005`.
+- Recorded the key scope limit: six editable phrases by default, classified from AirPods motion with a template classifier; this is not open-vocabulary speech-to-text.
+- Captured GitHub issue #1 separately as `src-2026-12-02-006`. The reporter's build failed with a property-list parse error; a commenter reported a successful build on Xcode 27. The reporter's Xcode version is unknown, and the issue remains open.
+- No software was downloaded, installed, built, or run. No accuracy or privacy claims were independently tested. No wiki page was added, so `vault/index.md` was not changed.
